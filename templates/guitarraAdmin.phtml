@@ -1,0 +1,14 @@
+<?php
+require "headerAdmin.phtml";
+?>
+
+<div class="container">
+    
+    <h2><?= $guitarra->nombre; ?></h2>
+    <ul>
+        <li>Categoria: <?= $guitarra->categoria_nombre; ?></li>
+        <li>Precio: $<?= $guitarra->precio; ?></li>
+        <a href="form_updateCategoria/<?= $guitarra->id_guitarra; ?>"><button class="btn">Cambiar categoria</button></a>
+</ul>
+</div>
+
